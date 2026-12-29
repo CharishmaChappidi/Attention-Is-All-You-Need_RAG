@@ -1,0 +1,33 @@
+.env
+venv/
+__pycache__/
+vector_store/
+processed/
+data/
+.pytest_cache/
+# Environment variables
+.env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated data
+processed/
+vector_store/
+data/
+
+# IDE settings
+.vscode/
+
+# Model cache
+.cache/
+
+# Logs
+*.log
